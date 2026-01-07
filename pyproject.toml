@@ -1,0 +1,23 @@
+[project]
+name = "novelwrite"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "loguru>=0.7.3",
+    "paddleocr[all]==3.3.2",
+    "paddlepaddle-gpu==3.2.2",
+    #"paddlex[ocr]>=3.3.12",
+]
+
+[tool.uv]
+index-strategy = "unsafe-best-match"
+
+[tool.uv.sources]
+paddlepaddle-gpu = { index = "paddle" }
+
+[[tool.uv.index]]
+url = "https://www.paddlepaddle.org.cn/packages/stable/cu129/"
+name = "paddle"
+default = false
