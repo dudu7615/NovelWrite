@@ -2,7 +2,7 @@ from dataclasses import dataclass
 import typer
 import re
 
-from Sql import Chapter
+from modules.Sql import Chapter
 from modules.Logger import logger
 from modules.Paths import *
 

@@ -1,6 +1,6 @@
 from modules.Logger import logger
+from modules.Sql import Chapter
 
-from .Sql import Chapter
 from .Ai import createChatCompletion, Message, RoleType
 from . import Promats
 
