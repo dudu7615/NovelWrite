@@ -1,0 +1,15 @@
+Qwen3-Max:
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  api_key: sk-4f552b38f824472eb1e0af90d854323e
+  model: qwen3-max
+
+qwen3:8b-q4_K_M:
+  base_url: http://localhost:11434/v1
+  api_key: ollama
+  model: qwen3:8b-q4_K_M
+
+GLM-4.7-Flash:
+  base_url: https://open.bigmodel.cn/api/paas/v4/
+  api_key: 6d1847d3044742498efb0c63b37bc904.fstXIOTUYIKZI4oa
+  model: glm-4.7-flash
+  thinking: { "type": "disabled" }
